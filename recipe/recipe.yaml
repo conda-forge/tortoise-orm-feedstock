@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: tortoise-orm
-  version: "1.1.9"
+  version: "1.2.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name | replace('-', '_') }}-${{ version }}.tar.gz
-  sha256: 0399e1aa9518620f8b9c455598ac06ab890332c03e335cfca4b73b48d4e6abaa
+  sha256: 081b8b836c1b787d53389c95fded3143adea5d5ac4e518750023b57cae1ecc52
 
 build:
   number: 0
